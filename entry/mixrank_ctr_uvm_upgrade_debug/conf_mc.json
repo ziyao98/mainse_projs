@@ -1,0 +1,2177 @@
+{
+  "label":[
+    {
+      "column_name":"pv"
+    },
+    {
+      "column_name":"pay"
+    },
+    {
+      "column_name":"allnet_click"
+    },
+    {
+      "column_name":"allnet_pay"
+    },
+    {
+      "column_name":"cart"
+    },
+    {
+      "column_name":"stay_time"
+    },
+    {
+      "column_name":"page_pos"
+    }
+  ],
+  "usersex_d": [
+    {
+      "column_name": "usersex_d"
+    }
+  ],
+  "userpower_d": [
+    {
+      "column_name": "userpower_d"
+    }
+  ],
+  "userage_d": [
+    {
+      "column_name": "userage_d"
+    }
+  ],
+  "usertag": [
+    {
+      "column_name": "usertag"
+    }
+  ],
+  "is_first_page": [
+    {
+      "column_name": "is_first_page"
+    }
+  ],
+  "page_all_clicks": [
+    {
+      "column_name": "page_all_clicks"
+    }
+  ],
+  "page_all_pays": [
+    {
+      "column_name": "page_all_pays"
+    }
+  ],
+  "hour_all_clicks": [
+    {
+      "column_name": "hour_all_clicks"
+    }
+  ],
+  "hour_all_pays": [
+    {
+      "column_name": "hour_all_pays"
+    }
+  ],
+  "hs_inshop": [
+    {
+      "column_name": "hs_inshop"
+    }
+  ],
+  "model_type": [
+    {
+      "column_name": "model_type"
+    }
+  ],
+  "pay_ord_cnt_3m_013": [
+    {
+      "column_name": "pay_ord_cnt_3m_013"
+    }
+  ],
+  "pay_ord_amt_3m_019": [
+    {
+      "column_name": "pay_ord_amt_3m_019"
+    }
+  ],
+  "pay_ord_cnt_6m_012": [
+    {
+      "column_name": "pay_ord_cnt_6m_012"
+    }
+  ],
+  "pay_ord_amt_6m_017": [
+    {
+      "column_name": "pay_ord_amt_6m_017"
+    }
+  ],
+  "pay_ord_cnt_1y_010": [
+    {
+      "column_name": "pay_ord_cnt_1y_010"
+    }
+  ],
+  "pay_ord_amt_1y_009": [
+    {
+      "column_name": "pay_ord_amt_1y_009"
+    }
+  ],
+  "pay_amt_ind_pm_1y": [
+    {
+      "column_name": "pay_amt_ind_pm_1y"
+    }
+  ],
+  "scene_active_days": [
+    {
+      "column_name": "scene_active_days"
+    }
+  ],
+  "pay_ord_amt_1m_107": [
+    {
+      "column_name": "pay_ord_amt_1m_107"
+    }
+  ],
+  "content_consume_prefer": [
+    {
+      "column_name": "content_consume_prefer"
+    }
+  ],
+  "content_level1_prefer": [
+    {
+      "column_name": "content_level1_prefer"
+    }
+  ],
+  "content_level2_prefer": [
+    {
+      "column_name": "content_level2_prefer"
+    }
+  ],
+  "st_visit_motivation": [
+    {
+      "column_name": "st_visit_motivation"
+    }
+  ],
+  "decline_pred": [
+    {
+      "column_name": "decline_pred"
+    }
+  ],
+  "key_interest_of_consumers": [
+    {
+      "column_name": "key_interest_of_consumers"
+    }
+  ],
+  "passive_visit": [
+    {
+      "column_name": "passive_visit"
+    }
+  ],
+  "decisive_factor_achievement_pred": [
+    {
+      "column_name": "decisive_factor_achievement_pred"
+    }
+  ],
+  "decisive_factor_coupon_pred": [
+    {
+      "column_name": "decisive_factor_coupon_pred"
+    }
+  ],
+  "decisive_factor_item_pred": [
+    {
+      "column_name": "decisive_factor_item_pred"
+    }
+  ],
+  "decisive_factor_virtual_pred": [
+    {
+      "column_name": "decisive_factor_virtual_pred"
+    }
+  ],
+  "top_sensitivity": [
+    {
+      "column_name": "top_sensitivity"
+    }
+  ],
+  "price_sensitivity": [
+    {
+      "column_name": "price_sensitivity"
+    }
+  ],
+  "xf": [
+    {
+      "column_name": "xf"
+    }
+  ],
+  "xg": [
+    {
+      "column_name": "xg"
+    }
+  ],
+  "uw": [
+    {
+      "column_name": "uw"
+    }
+  ],
+  "uc": [
+    {
+      "column_name": "uc"
+    }
+  ],
+  "ctr": [
+    {
+      "column_name": "ctr"
+    }
+  ],
+  "cvr": [
+    {
+      "column_name": "cvr"
+    }
+  ],
+  "bid": [
+    {
+      "column_name": "bid"
+    }
+  ],
+  "qzt_ecpm": [
+    {
+      "column_name": "qzt_ecpm"
+    }
+  ],
+  "qzt_bid_price": [
+    {
+      "column_name": "qzt_bid_price"
+    }
+  ],
+  "vp": [
+    {
+      "column_name": "vp"
+    }
+  ],
+  "up_price": [
+    {
+      "column_name": "up_price"
+    }
+  ],
+  "selected_sku_est_price": [
+    {
+      "column_name": "selected_sku_est_price"
+    }
+  ],
+  "price_all_clicks": [
+    {
+      "column_name": "price_all_clicks"
+    }
+  ],
+  "price_all_pays": [
+    {
+      "column_name": "price_all_pays"
+    }
+  ],
+  "context_match_cate_id_pv": [
+    {
+      "column_name": "context_match_cate_id_pv"
+    }
+  ],
+  "context_match_brand_id_pv": [
+    {
+      "column_name": "context_match_brand_id_pv"
+    }
+  ],
+  "context_match_seller_id_pv": [
+    {
+      "column_name": "context_match_seller_id_pv"
+    }
+  ],
+  "context_rank_price": [
+    {
+      "column_name": "context_rank_price"
+    }
+  ],
+  "context_rank_s_pv": [
+    {
+      "column_name": "context_rank_s_pv"
+    }
+  ],
+  "context_rank_s_ipv": [
+    {
+      "column_name": "context_rank_s_ipv"
+    }
+  ],
+  "context_rank_all_ipv": [
+    {
+      "column_name": "context_rank_all_ipv"
+    }
+  ],
+  "context_compare_avg_price": [
+    {
+      "column_name": "context_compare_avg_price"
+    }
+  ],
+  "context_compare_avg_s_pv": [
+    {
+      "column_name": "context_compare_avg_s_pv"
+    }
+  ],
+  "context_compare_avg_s_ipv": [
+    {
+      "column_name": "context_compare_avg_s_ipv"
+    }
+  ],
+  "context_compare_avg_all_ipv": [
+    {
+      "column_name": "context_compare_avg_all_ipv"
+    }
+  ],
+  "context_diff_avg_price": [
+    {
+      "column_name": "context_diff_avg_price"
+    }
+  ],
+  "context_diff_avg_s_pv": [
+    {
+      "column_name": "context_diff_avg_s_pv"
+    }
+  ],
+  "context_diff_avg_s_ipv": [
+    {
+      "column_name": "context_diff_avg_s_ipv"
+    }
+  ],
+  "context_diff_avg_all_ipv": [
+    {
+      "column_name": "context_diff_avg_all_ipv"
+    }
+  ],
+  "click_context_match_cate_id_pv": [
+    {
+      "column_name": "click_context_match_cate_id_pv"
+    }
+  ],
+  "click_context_match_brand_id_pv": [
+    {
+      "column_name": "click_context_match_brand_id_pv"
+    }
+  ],
+  "click_context_match_seller_id_pv": [
+    {
+      "column_name": "click_context_match_seller_id_pv"
+    }
+  ],
+  "click_context_rank_price": [
+    {
+      "column_name": "click_context_rank_price"
+    }
+  ],
+  "click_context_rank_s_pv": [
+    {
+      "column_name": "click_context_rank_s_pv"
+    }
+  ],
+  "click_context_rank_s_ipv": [
+    {
+      "column_name": "click_context_rank_s_ipv"
+    }
+  ],
+  "click_context_compare_avg_price": [
+    {
+      "column_name": "click_context_compare_avg_price"
+    }
+  ],
+  "click_context_compare_avg_s_pv": [
+    {
+      "column_name": "click_context_compare_avg_s_pv"
+    }
+  ],
+  "click_context_compare_avg_s_ipv": [
+    {
+      "column_name": "click_context_compare_avg_s_ipv"
+    }
+  ],
+  "click_context_compare_avg_all_ipv": [
+    {
+      "column_name": "click_context_compare_avg_all_ipv"
+    }
+  ],
+  "click_context_rank_all_ipv": [
+    {
+      "column_name": "click_context_rank_all_ipv"
+    }
+  ],
+  "click_context_diff_avg_price": [
+    {
+      "column_name": "click_context_diff_avg_price"
+    }
+  ],
+  "click_context_diff_avg_s_pv": [
+    {
+      "column_name": "click_context_diff_avg_s_pv"
+    }
+  ],
+  "click_context_diff_avg_s_ipv": [
+    {
+      "column_name": "click_context_diff_avg_s_ipv"
+    }
+  ],
+  "last_click_context_match_cate_id": [
+    {
+      "column_name": "last_click_context_match_cate_id"
+    }
+  ],
+  "last_click_context_match_brand_id": [
+    {
+      "column_name": "last_click_context_match_brand_id"
+    }
+  ],
+  "last_click_context_match_seller_id": [
+    {
+      "column_name": "last_click_context_match_seller_id"
+    }
+  ],
+  "last_click_context_compare_price": [
+    {
+      "column_name": "last_click_context_compare_price"
+    }
+  ],
+  "last_click_context_compare_pv": [
+    {
+      "column_name": "last_click_context_compare_pv"
+    }
+  ],
+  "last_click_context_compare_s_ipv": [
+    {
+      "column_name": "last_click_context_compare_s_ipv"
+    }
+  ],
+  "click_context_diff_avg_all_ipv": [
+    {
+      "column_name": "click_context_diff_avg_all_ipv"
+    }
+  ],
+  "last_click_context_compare_all_ipv": [
+    {
+      "column_name": "last_click_context_compare_all_ipv"
+    }
+  ],
+  "last_click_context_diff_price": [
+    {
+      "column_name": "last_click_context_diff_price"
+    }
+  ],
+  "last_click_context_diff_s_pv": [
+    {
+      "column_name": "last_click_context_diff_s_pv"
+    }
+  ],
+  "last_click_context_diff_s_ipv": [
+    {
+      "column_name": "last_click_context_diff_s_ipv"
+    }
+  ],
+  "last_click_context_diff_all_ipv": [
+    {
+      "column_name": "last_click_context_diff_all_ipv"
+    }
+  ],
+  "context_ipv": [
+    {
+      "column_name": "context_ipv"
+    }
+  ],
+  "context_pv": [
+    {
+      "column_name": "context_pv"
+    }
+  ],
+  "context_ctr": [
+    {
+      "column_name": "context_ctr"
+    }
+  ],
+  "context_stay_time": [
+    {
+      "column_name": "context_stay_time"
+    }
+  ],
+  "context_skip_items": [
+    {
+      "column_name": "context_skip_items"
+    }
+  ],
+  "context_rank_s_pay": [
+    {
+      "column_name": "context_rank_s_pay"
+    }
+  ],
+  "context_rank_all_pay": [
+    {
+      "column_name": "context_rank_all_pay"
+    }
+  ],
+  "context_compare_avg_s_pay": [
+    {
+      "column_name": "context_compare_avg_s_pay"
+    }
+  ],
+  "context_compare_avg_all_pay": [
+    {
+      "column_name": "context_compare_avg_all_pay"
+    }
+  ],
+  "context_diff_avg_s_pay": [
+    {
+      "column_name": "context_diff_avg_s_pay"
+    }
+  ],
+  "context_diff_avg_all_pay": [
+    {
+      "column_name": "context_diff_avg_all_pay"
+    }
+  ],
+  "click_context_rank_s_pay": [
+    {
+      "column_name": "click_context_rank_s_pay"
+    }
+  ],
+  "click_context_rank_all_pay": [
+    {
+      "column_name": "click_context_rank_all_pay"
+    }
+  ],
+  "click_context_compare_avg_s_pay": [
+    {
+      "column_name": "click_context_compare_avg_s_pay"
+    }
+  ],
+  "click_context_compare_avg_all_pay": [
+    {
+      "column_name": "click_context_compare_avg_all_pay"
+    }
+  ],
+  "click_context_diff_avg_s_pay": [
+    {
+      "column_name": "click_context_diff_avg_s_pay"
+    }
+  ],
+  "click_context_diff_avg_all_pay": [
+    {
+      "column_name": "click_context_diff_avg_all_pay"
+    }
+  ],
+  "last_click_context_compare_s_pay": [
+    {
+      "column_name": "last_click_context_compare_s_pay"
+    }
+  ],
+  "last_click_context_compare_all_pay": [
+    {
+      "column_name": "last_click_context_compare_all_pay"
+    }
+  ],
+  "last_click_context_diff_s_pay": [
+    {
+      "column_name": "last_click_context_diff_s_pay"
+    }
+  ],
+  "last_click_context_diff_all_pay": [
+    {
+      "column_name": "last_click_context_diff_all_pay"
+    }
+  ],
+  "query_item_pv_90": [
+    {
+      "column_name": "query_item_pv_90"
+    }
+  ],
+  "query_item_pv_180": [
+    {
+      "column_name": "query_item_pv_180"
+    }
+  ],
+  "query_item_ipv_90": [
+    {
+      "column_name": "query_item_ipv_90"
+    }
+  ],
+  "query_item_ipv_180": [
+    {
+      "column_name": "query_item_ipv_180"
+    }
+  ],
+  "query_item_pay_90": [
+    {
+      "column_name": "query_item_pay_90"
+    }
+  ],
+  "query_item_pay_180": [
+    {
+      "column_name": "query_item_pay_180"
+    }
+  ],
+  "query_item_cart_180": [
+    {
+      "column_name": "query_item_cart_180"
+    }
+  ],
+  "query_item_pv_30": [
+    {
+      "column_name": "query_item_pv_30"
+    }
+  ],
+  "query_item_ipv_30": [
+    {
+      "column_name": "query_item_ipv_30"
+    }
+  ],
+  "query_item_pay_30": [
+    {
+      "column_name": "query_item_pay_30"
+    }
+  ],
+  "query_item_cart_30": [
+    {
+      "column_name": "query_item_cart_30"
+    }
+  ],
+  "query_item_pdb_btn_cnt_30": [
+    {
+      "column_name": "query_item_pdb_btn_cnt_30"
+    }
+  ],
+  "query_item_ui_pos_avg_30": [
+    {
+      "column_name": "query_item_ui_pos_avg_30"
+    }
+  ],
+  "query_item_pre_ctr_30": [
+    {
+      "column_name": "query_item_pre_ctr_30"
+    }
+  ],
+  "query_item_pre_cvr_30": [
+    {
+      "column_name": "query_item_pre_cvr_30"
+    }
+  ],
+  "query_seller_pv_30": [
+    {
+      "column_name": "query_seller_pv_30"
+    }
+  ],
+  "query_seller_ipv_30": [
+    {
+      "column_name": "query_seller_ipv_30"
+    }
+  ],
+  "query_seller_pay_30": [
+    {
+      "column_name": "query_seller_pay_30"
+    }
+  ],
+  "query_seller_cart_30": [
+    {
+      "column_name": "query_seller_cart_30"
+    }
+  ],
+  "query_seller_pre_cvr_30": [
+    {
+      "column_name": "query_seller_pre_cvr_30"
+    }
+  ],
+  "u2i_long_pv_num": [
+    {
+      "column_name": "u2i_long_pv_num"
+    }
+  ],
+  "u2i_long_pv_time": [
+    {
+      "column_name": "u2i_long_pv_time"
+    }
+  ],
+  "u2i_real_pv_num": [
+    {
+      "column_name": "u2i_real_pv_num"
+    }
+  ],
+  "u2i_real_pv_time": [
+    {
+      "column_name": "u2i_real_pv_time"
+    }
+  ],
+  "u2i_real_pv_seller_cnt_new": [
+    {
+      "column_name": "u2i_real_pv_seller_cnt_new"
+    }
+  ],
+  "u2i_real_pv_seller_delta_time_new": [
+    {
+      "column_name": "u2i_real_pv_seller_delta_time_new"
+    }
+  ],
+  "u2i_pv_seller_cnt_new": [
+    {
+      "column_name": "u2i_pv_seller_cnt_new"
+    }
+  ],
+  "u2i_pv_seller_delta_time_new": [
+    {
+      "column_name": "u2i_pv_seller_delta_time_new"
+    }
+  ],
+  "u2i_real_pv_brand_cnt_new": [
+    {
+      "column_name": "u2i_real_pv_brand_cnt_new"
+    }
+  ],
+  "u2i_real_pv_brand_delta_time_new": [
+    {
+      "column_name": "u2i_real_pv_brand_delta_time_new"
+    }
+  ],
+  "u2i_pv_brand_cnt_new": [
+    {
+      "column_name": "u2i_pv_brand_cnt_new"
+    }
+  ],
+  "u2i_pv_brand_delta_time_new": [
+    {
+      "column_name": "u2i_pv_brand_delta_time_new"
+    }
+  ],
+  "u2i_real_pv_cate_cnt_new": [
+    {
+      "column_name": "u2i_real_pv_cate_cnt_new"
+    }
+  ],
+  "u2i_real_pv_cate_delta_time_new": [
+    {
+      "column_name": "u2i_real_pv_cate_delta_time_new"
+    }
+  ],
+  "u2i_pv_cate_cnt_new": [
+    {
+      "column_name": "u2i_pv_cate_cnt_new"
+    }
+  ],
+  "u2i_pv_cate_delta_time_new": [
+    {
+      "column_name": "u2i_pv_cate_delta_time_new"
+    }
+  ],
+  "u2i_real_pv_newpid_cnt_new": [
+    {
+      "column_name": "u2i_real_pv_newpid_cnt_new"
+    }
+  ],
+  "u2i_real_pv_newpid_delta_time_new": [
+    {
+      "column_name": "u2i_real_pv_newpid_delta_time_new"
+    }
+  ],
+  "u2i_pv_newpid_cnt_new": [
+    {
+      "column_name": "u2i_pv_newpid_cnt_new"
+    }
+  ],
+  "u2i_pv_newpid_delta_time_new": [
+    {
+      "column_name": "u2i_pv_newpid_delta_time_new"
+    }
+  ],
+  "pv_u2i_delta_time_new": [
+    {
+      "column_name": "pv_u2i_delta_time_new"
+    }
+  ],
+  "pv_is_u2i": [
+    {
+      "column_name": "pv_is_u2i"
+    }
+  ],
+  "qit_diversity": [
+    {
+      "column_name": "qit_diversity"
+    }
+  ],
+  "ipv_cate1_2w":[
+    {
+      "column_name":"ipv_cate1_2w"
+    }
+  ],
+  "ipv_cate_1m":[
+    {
+      "column_name":"ipv_cate_1m"
+    }
+  ],
+  "cart_cnt_cate_1m":[
+    {
+      "column_name":"cart_cnt_cate_1m"
+    }
+  ],
+  "stay_time_len_cate_1m":[
+    {
+      "column_name":"stay_time_len_cate_1m"
+    }
+  ],
+  "stay_time_len_cate1_2w":[
+    {
+      "column_name":"stay_time_len_cate1_2w"
+    }
+  ],
+  "stay_time_len_cate2_2w":[
+    {
+      "column_name":"stay_time_len_cate2_2w"
+    }
+  ],
+  "ipv_cate2_2w":[
+    {
+      "column_name":"ipv_cate2_2w"
+    }
+  ],
+  "ipv_cate_2w":[
+    {
+      "column_name":"ipv_cate_2w"
+    }
+  ],
+  "stay_time_len_cate_2w":[
+    {
+      "column_name":"stay_time_len_cate_2w"
+    }
+  ],
+  "cate_level1_purchase_power_level":[
+    {
+      "column_name":"cate_level1_purchase_power_level"
+    }
+  ],
+  "cate_level2_purchase_power_level":[
+    {
+      "column_name":"cate_level2_purchase_power_level"
+    }
+  ],
+  "cate1_preference_of_users":[
+    {
+      "column_name":"cate1_preference_of_users"
+    }
+  ],
+  "cate2_preference_of_users":[
+    {
+      "column_name":"cate2_preference_of_users"
+    }
+  ],
+  "uid":[
+    {
+      "column_name":"uid"
+    }
+  ],
+  "gd_industry":[
+    {
+      "column_name":"gd_industry"
+    }
+  ],
+  "lst_vist_ip_province":[
+    {
+      "column_name":"lst_vist_ip_province"
+    }
+  ],
+  "lst_vist_ip_city":[
+    {
+      "column_name":"lst_vist_ip_city"
+    }
+  ],
+  "is_not_main_account":[
+    {
+      "column_name":"is_not_main_account"
+    }
+  ],
+  "is_risk_device":[
+    {
+      "column_name":"is_risk_device"
+    }
+  ],
+  "is_has_pet_pred":[
+    {
+      "column_name":"is_has_pet_pred"
+    }
+  ],
+  "pp_level":[
+    {
+      "column_name":"pp_level"
+    }
+  ],
+  "id_gender":[
+    {
+      "column_name":"id_gender"
+    }
+  ],
+  "is_foreign":[
+    {
+      "column_name":"is_foreign"
+    }
+  ],
+  "pred_has_house":[
+    {
+      "column_name":"pred_has_house"
+    }
+  ],
+  "pred_baby_age":[
+    {
+      "column_name":"pred_baby_age"
+    }
+  ],
+  "pred_life_stage_hasbaby":[
+    {
+      "column_name":"pred_life_stage_hasbaby"
+    }
+  ],
+  "county_name":[
+    {
+      "column_name":"county_name"
+    }
+  ],
+  "city_level":[
+    {
+      "column_name":"city_level"
+    }
+  ],
+  "city_name":[
+    {
+      "column_name":"city_name"
+    }
+  ],
+  "phone_brand":[
+    {
+      "column_name":"phone_brand"
+    }
+  ],
+  "id_birthyear":[
+    {
+      "column_name":"id_birthyear"
+    }
+  ],
+  "prov_name":[
+    {
+      "column_name":"prov_name"
+    }
+  ],
+  "pred_is_undergraduate":[
+    {
+      "column_name":"pred_is_undergraduate"
+    }
+  ],
+  "pred_gender":[
+    {
+      "column_name":"pred_gender"
+    }
+  ],
+  "car_series":[
+    {
+      "column_name":"car_series"
+    }
+  ],
+  "id_age":[
+    {
+      "column_name":"id_age"
+    }
+  ],
+  "tm_level":[
+    {
+      "column_name":"tm_level"
+    }
+  ],
+  "phone_model":[
+    {
+      "column_name":"phone_model"
+    }
+  ],
+  "buyer_star_name":[
+    {
+      "column_name":"buyer_star_name"
+    }
+  ],
+  "is_seller":[
+    {
+      "column_name":"is_seller"
+    }
+  ],
+  "country_code":[
+    {
+      "column_name":"country_code"
+    }
+  ],
+  "client_type":[
+    {
+      "column_name":"client_type"
+    }
+  ],
+  "search_from":[
+    {
+      "column_name":"search_from"
+    }
+  ],
+  "tjb_lifecycle":[
+    {
+      "column_name":"tjb_lifecycle"
+    }
+  ],
+  "taofriends_num":[
+    {
+      "column_name":"taofriends_num"
+    }
+  ],
+  "share_freq":[
+    {
+      "column_name":"share_freq"
+    }
+  ],
+  "predict_income":[
+    {
+      "column_name":"predict_income"
+    }
+  ],
+  "house_price":[
+    {
+      "column_name":"house_price"
+    }
+  ],
+  "neibor_predict_income":[
+    {
+      "column_name":"neibor_predict_income"
+    }
+  ],
+  "house_price_country_iv":[
+    {
+      "column_name":"house_price_country_iv"
+    }
+  ],
+  "phone_use_month":[
+    {
+      "column_name":"phone_use_month"
+    }
+  ],
+  "tq_score":[
+    {
+      "column_name":"tq_score"
+    }
+  ],
+  "tq_level":[
+    {
+      "column_name":"tq_level"
+    }
+  ],
+  "user_regdate":[
+    {
+      "column_name":"user_regdate"
+    }
+  ],
+  "click_item_price":[
+    {
+      "column_name":"click_item_price"
+    }
+  ],
+  "click_rank_score":[
+    {
+      "column_name":"click_rank_score"
+    }
+  ],
+  "final_rank_score":[
+    {
+      "column_name":"final_rank_score"
+    }
+  ],
+  "vst_cate_lvl1_cnt_1m":[
+    {
+      "column_name":"vst_cate_lvl1_cnt_1m"
+    }
+  ],
+  "vst_days_1m":[
+    {
+      "column_name":"vst_days_1m"
+    }
+  ],
+  "luxury_visit_cnt_1y":[
+    {
+      "column_name":"luxury_visit_cnt_1y"
+    }
+  ],
+  "luxury_deal_amt_1y":[
+    {
+      "column_name":"luxury_deal_amt_1y"
+    }
+  ],
+  "ipv_1m":[
+    {
+      "column_name":"ipv_1m"
+    }
+  ],
+  "pv_1m":[
+    {
+      "column_name":"pv_1m"
+    }
+  ],
+  "stay_time_len_1m":[
+    {
+      "column_name":"stay_time_len_1m"
+    }
+  ],
+  "click_leafcat_cnt":[
+    {
+      "column_name":"click_leafcat_cnt"
+    }
+  ],
+  "click_cnt":[
+    {
+      "column_name":"click_cnt"
+    }
+  ],
+  "s_day30_pv":[
+    {
+      "column_name":"s_day30_pv"
+    }
+  ],
+  "s_day30_ipv":[
+    {
+      "column_name":"s_day30_ipv"
+    }
+  ],
+  "s_day30_cart_cnt":[
+    {
+      "column_name":"s_day30_cart_cnt"
+    }
+  ],
+  "all_day30_ipv":[
+    {
+      "column_name":"all_day30_ipv"
+    }
+  ],
+  "all_day30_collect_cnt":[
+    {
+      "column_name":"all_day30_collect_cnt"
+    }
+  ],
+  "all_day30_cart_cnt":[
+    {
+      "column_name":"all_day30_cart_cnt"
+    }
+  ],
+  "user_seller_ipv_90":[
+    {
+      "column_name":"user_seller_ipv_90"
+    }
+  ],
+  "user_seller_ipv_180":[
+    {
+      "column_name":"user_seller_ipv_180"
+    }
+  ],
+  "user_seller_st_90":[
+    {
+      "column_name":"user_seller_st_90"
+    }
+  ],
+  "user_seller_st_180":[
+    {
+      "column_name":"user_seller_st_180"
+    }
+  ],
+  "user_seller_cart_180":[
+    {
+      "column_name":"user_seller_cart_180"
+    }
+  ],
+  "s_day30_pay_fee":[
+    {
+      "column_name":"s_day30_pay_fee"
+    }
+  ],
+  "s_day30_pay_cnt":[
+    {
+      "column_name":"s_day30_pay_cnt"
+    }
+  ],
+  "all_day30_pay_fee":[
+    {
+      "column_name":"all_day30_pay_fee"
+    }
+  ],
+  "all_day30_pay_cnt":[
+    {
+      "column_name":"all_day30_pay_cnt"
+    }
+  ],
+  "pay_leafcat_cnt":[
+    {
+      "column_name":"pay_leafcat_cnt"
+    }
+  ],
+  "pay_cnt":[
+    {
+      "column_name":"pay_cnt"
+    }
+  ],
+  "pay_vip_type":[
+    {
+      "column_name":"pay_vip_type"
+    }
+  ],
+  "pay_fee_rank_score":[
+    {
+      "column_name":"pay_fee_rank_score"
+    }
+  ],
+  "pay_rank_score":[
+    {
+      "column_name":"pay_rank_score"
+    }
+  ],
+  "pay_quantity":[
+    {
+      "column_name":"pay_quantity"
+    }
+  ],
+  "pay_fee":[
+    {
+      "column_name":"pay_fee"
+    }
+  ],
+  "pay_hdj":[
+    {
+      "column_name":"pay_hdj"
+    }
+  ],
+  "per_ord_amt_1y":[
+    {
+      "column_name":"per_ord_amt_1y"
+    }
+  ],
+  "pay_ord_days_1y":[
+    {
+      "column_name":"pay_ord_days_1y"
+    }
+  ],
+  "pay_ord_days_1m":[
+    {
+      "column_name":"pay_ord_days_1m"
+    }
+  ],
+  "pay_ord_days_3m":[
+    {
+      "column_name":"pay_ord_days_3m"
+    }
+  ],
+  "pay_ord_itm_cnt_6m":[
+    {
+      "column_name":"pay_ord_itm_cnt_6m"
+    }
+  ],
+  "pay_ord_amt_1y":[
+    {
+      "column_name":"pay_ord_amt_1y"
+    }
+  ],
+  "pay_ord_itm_qty_1y":[
+    {
+      "column_name":"pay_ord_itm_qty_1y"
+    }
+  ],
+  "pay_ord_itm_qty_1m":[
+    {
+      "column_name":"pay_ord_itm_qty_1m"
+    }
+  ],
+  "pay_ord_amt_1m":[
+    {
+      "column_name":"pay_ord_amt_1m"
+    }
+  ],
+  "pay_ord_itm_qty_3m":[
+    {
+      "column_name":"pay_ord_itm_qty_3m"
+    }
+  ],
+  "pay_ord_amt_3m":[
+    {
+      "column_name":"pay_ord_amt_3m"
+    }
+  ],
+  "pay_ord_cnt_1y":[
+    {
+      "column_name":"pay_ord_cnt_1y"
+    }
+  ],
+  "pay_ord_itm_cnt_1m":[
+    {
+      "column_name":"pay_ord_itm_cnt_1m"
+    }
+  ],
+  "pay_ord_itm_cnt_3m":[
+    {
+      "column_name":"pay_ord_itm_cnt_3m"
+    }
+  ],
+  "pay_ord_cnt_3m":[
+    {
+      "column_name":"pay_ord_cnt_3m"
+    }
+  ],
+  "pay_ord_cnt_1m":[
+    {
+      "column_name":"pay_ord_cnt_1m"
+    }
+  ],
+  "pay_ord_itm_cnt_1y":[
+    {
+      "column_name":"pay_ord_itm_cnt_1y"
+    }
+  ],
+  "pay_ord_cnt_6m":[
+    {
+      "column_name":"pay_ord_cnt_6m"
+    }
+  ],
+  "pay_ord_amt_6m":[
+    {
+      "column_name":"pay_ord_amt_6m"
+    }
+  ],
+  "pay_ord_days_6m":[
+    {
+      "column_name":"pay_ord_days_6m"
+    }
+  ],
+  "user_seller_pay_90":[
+    {
+      "column_name":"user_seller_pay_90"
+    }
+  ],
+  "user_seller_pay_180":[
+    {
+      "column_name":"user_seller_pay_180"
+    }
+  ],
+  "user_seller_gmv_90":[
+    {
+      "column_name":"user_seller_gmv_90"
+    }
+  ],
+  "user_seller_gmv_180":[
+    {
+      "column_name":"user_seller_gmv_180"
+    }
+  ],
+  "queryseg_norm_d":[
+    {
+      "column_name":"queryseg_norm_d"
+    }
+  ],
+  "queryseg_norm":[
+    {
+      "column_name":"queryseg_norm"
+    }
+  ],
+  "query_norm":[
+    {
+      "column_name":"query_norm"
+    }
+  ],
+  "rel_cate":[
+    {
+      "column_name":"rel_cate"
+    }
+  ],
+  "rel_leaf_cate":[
+    {
+      "column_name":"rel_leaf_cate"
+    }
+  ],
+  "rel_top1_cate":[
+    {
+      "column_name":"rel_top1_cate"
+    }
+  ],
+  "query_brand":[
+    {
+      "column_name":"query_brand"
+    }
+  ],
+  "rel_top1_leaf_cate":[
+    {
+      "column_name":"rel_top1_leaf_cate"
+    }
+  ],
+  "is_contains_zh":[
+    {
+      "column_name":"is_contains_zh"
+    }
+  ],
+  "query_has_brand":[
+    {
+      "column_name":"query_has_brand"
+    }
+  ],
+  "mlrscore":[
+    {
+      "column_name":"mlrscore"
+    }
+  ],
+  "qsn_pv7":[
+    {
+      "column_name":"qsn_pv7"
+    }
+  ],
+  "qsn_ipv7":[
+    {
+      "column_name":"qsn_ipv7"
+    }
+  ],
+  "qsn_uitem14":[
+    {
+      "column_name":"qsn_uitem14"
+    }
+  ],
+  "qsn_pv14":[
+    {
+      "column_name":"qsn_pv14"
+    }
+  ],
+  "qsn_ipv14":[
+    {
+      "column_name":"qsn_ipv14"
+    }
+  ],
+  "qsn_pay14":[
+    {
+      "column_name":"qsn_pay14"
+    }
+  ],
+  "qsn_pay_amt14":[
+    {
+      "column_name":"qsn_pay_amt14"
+    }
+  ],
+  "qn_trans_num_avg_30d":[
+    {
+      "column_name":"qn_trans_num_avg_30d"
+    }
+  ],
+  "qn_pv_avg_30d":[
+    {
+      "column_name":"qn_pv_avg_30d"
+    }
+  ],
+  "qn_pv_first_avg_30d":[
+    {
+      "column_name":"qn_pv_first_avg_30d"
+    }
+  ],
+  "qn_payuv_avg_30d":[
+    {
+      "column_name":"qn_payuv_avg_30d"
+    }
+  ],
+  "qn_trans_amt_avg_30d":[
+    {
+      "column_name":"qn_trans_amt_avg_30d"
+    }
+  ],
+  "qn_ipv_avg_30d":[
+    {
+      "column_name":"qn_ipv_avg_30d"
+    }
+  ],
+  "qn_ipvuv_avg_30d":[
+    {
+      "column_name":"qn_ipvuv_avg_30d"
+    }
+  ],
+  "qn_uv_avg_30d":[
+    {
+      "column_name":"qn_uv_avg_30d"
+    }
+  ],
+  "ui_page":[
+    {
+      "column_name":"ui_page"
+    }
+  ],
+  "ui_pos":[
+    {
+      "column_name":"ui_pos"
+    }
+  ],
+  "style":[
+    {
+      "column_name":"style"
+    }
+  ],
+  "item_id_d":[
+    {
+      "column_name":"item_id_d"
+    }
+  ],
+  "item_cate_id_d":[
+    {
+      "column_name":"item_cate_id_d"
+    }
+  ],
+  "item_brand_id_d":[
+    {
+      "column_name":"item_brand_id_d"
+    }
+  ],
+  "item_seller_id_d":[
+    {
+      "column_name":"item_seller_id_d"
+    }
+  ],
+  "title":[
+    {
+      "column_name":"title"
+    }
+  ],
+  "item_sex_d":[
+    {
+      "column_name":"item_sex_d"
+    }
+  ],
+  "item_price_d":[
+    {
+      "column_name":"item_price_d"
+    }
+  ],
+  "item_age_d":[
+    {
+      "column_name":"item_age_d"
+    }
+  ],
+  "itemtag":[
+    {
+      "column_name":"itemtag"
+    }
+  ],
+  "seller_level":[
+    {
+      "column_name":"seller_level"
+    }
+  ],
+  "bc_type_c2c":[
+    {
+      "column_name":"bc_type_c2c"
+    }
+  ],
+  "userSeedInfoNew":[
+    {
+      "column_name":"userSeedInfoNew"
+    }
+  ],
+  "launch_time_c2c":[
+    {
+      "column_name":"launch_time_c2c"
+    }
+  ],
+  "comment_count":[
+    {
+      "column_name":"comment_count"
+    }
+  ],
+  "pricerank":[
+    {
+      "column_name":"pricerank"
+    }
+  ],
+  "qt_score":[
+    {
+      "column_name":"qt_score"
+    }
+  ],
+  "uvsum":[
+    {
+      "column_name":"uvsum"
+    }
+  ],
+  "uvsum_suc":[
+    {
+      "column_name":"uvsum_suc"
+    }
+  ],
+  "s_nid_pv30_c2c":[
+    {
+      "column_name":"s_nid_pv30_c2c"
+    }
+  ],
+  "s_nid_ipv30_c2c":[
+    {
+      "column_name":"s_nid_ipv30_c2c"
+    }
+  ],
+  "s_nid_payuv30_c2c":[
+    {
+      "column_name":"s_nid_payuv30_c2c"
+    }
+  ],
+  "s_nid_gmv30_c2c":[
+    {
+      "column_name":"s_nid_gmv30_c2c"
+    }
+  ],
+  "all_nid_ipv30_c2c":[
+    {
+      "column_name":"all_nid_ipv30_c2c"
+    }
+  ],
+  "all_nid_payuv30_c2c":[
+    {
+      "column_name":"all_nid_payuv30_c2c"
+    }
+  ],
+  "s_seller_pv30_c2c":[
+    {
+      "column_name":"s_seller_pv30_c2c"
+    }
+  ],
+  "s_seller_ipv30_c2c":[
+    {
+      "column_name":"s_seller_ipv30_c2c"
+    }
+  ],
+  "s_seller_payuv30_c2c":[
+    {
+      "column_name":"s_seller_payuv30_c2c"
+    }
+  ],
+  "all_seller_ipv30_c2c":[
+    {
+      "column_name":"all_seller_ipv30_c2c"
+    }
+  ],
+  "all_seller_payuv30_c2c":[
+    {
+      "column_name":"all_seller_payuv30_c2c"
+    }
+  ],
+  "all_seller_payuv7_c2c":[
+    {
+      "column_name":"all_seller_payuv7_c2c"
+    }
+  ],
+  "s_seller_payuv7_c2c":[
+    {
+      "column_name":"s_seller_payuv7_c2c"
+    }
+  ],
+  "s_seller_ipv7_c2c":[
+    {
+      "column_name":"s_seller_ipv7_c2c"
+    }
+  ],
+  "s_seller_pv7_c2c":[
+    {
+      "column_name":"s_seller_pv7_c2c"
+    }
+  ],
+  "all_nid_payuv14_c2c":[
+    {
+      "column_name":"all_nid_payuv14_c2c"
+    }
+  ],
+  "all_nid_payuv7_c2c":[
+    {
+      "column_name":"all_nid_payuv7_c2c"
+    }
+  ],
+  "all_nid_ipv7_c2c":[
+    {
+      "column_name":"all_nid_ipv7_c2c"
+    }
+  ],
+  "s_nid_ipv14_c2c":[
+    {
+      "column_name":"s_nid_ipv14_c2c"
+    }
+  ],
+  "s_nid_payuv14_c2c":[
+    {
+      "column_name":"s_nid_payuv14_c2c"
+    }
+  ],
+  "s_nid_gmv7_c2c":[
+    {
+      "column_name":"s_nid_gmv7_c2c"
+    }
+  ],
+  "s_nid_payuv7_c2c":[
+    {
+      "column_name":"s_nid_payuv7_c2c"
+    }
+  ],
+  "s_nid_ipv7_c2c":[
+    {
+      "column_name":"s_nid_ipv7_c2c"
+    }
+  ],
+  "s_nid_pv7_c2c":[
+    {
+      "column_name":"s_nid_pv7_c2c"
+    }
+  ],
+  "is_supply":[
+    {
+      "column_name":"is_supply"
+    }
+  ],
+  "is_o2o":[
+    {
+      "column_name":"is_o2o"
+    }
+  ],
+  "is_qzt":[
+    {
+      "column_name":"is_qzt"
+    }
+  ],
+  "is_dynamic_ad":[
+    {
+      "column_name":"is_dynamic_ad"
+    }
+  ],
+  "is_p4p":[
+    {
+      "column_name":"is_p4p"
+    }
+  ],
+  "card_type":[
+    {
+      "column_name":"card_type"
+    }
+  ],
+  "ch_type":[
+    {
+      "column_name":"ch_type"
+    }
+  ],
+  "mainse_seq_length":[
+    {
+      "column_name":"mainse_seq_length"
+    }
+  ],
+  "mainse_seq":[
+    {
+      "column_name":"nid"
+    },
+    {
+      "column_name":"vb"
+    },
+    {
+      "column_name":"vu"
+    },
+    {
+      "column_name":"xf"
+    },
+    {
+      "column_name":"xg"
+    },
+    {
+      "column_name":"vp"
+    },
+    {
+      "column_name":"cate_id"
+    },
+    {
+      "column_name":"seller_id"
+    },
+    {
+      "column_name":"brand_id"
+    },
+    {
+      "column_name":"type"
+    }
+  ],
+  "ad_seq_length":[
+    {
+      "column_name":"ad_seq_length"
+    }
+  ],
+  "ad_seq":[
+    {
+      "column_name":"nid"
+    },
+    {
+      "column_name":"ctr"
+    },
+    {
+      "column_name":"cvr"
+    },
+    {
+      "column_name":"up_price"
+    },
+    {
+      "column_name":"cate_id"
+    },
+    {
+      "column_name":"seller_id"
+    },
+    {
+      "column_name":"brand_id"
+    }
+  ],
+  "opt_seq_length":[
+    {
+      "column_name":"opt_seq_length"
+    }
+  ],
+  "opt_seq":[
+    {
+      "column_name":"item_id_d"
+    },
+    {
+      "column_name":"item_cate_id_d"
+    },
+    {
+      "column_name":"item_brand_id_d"
+    },
+    {
+      "column_name":"item_seller_id_d"
+    },
+    {
+      "column_name":"itemtag"
+    },
+    {
+      "column_name":"title"
+    },
+    {
+      "column_name":"context_type"
+    },
+    {
+      "column_name":"context_time1"
+    },
+    {
+      "column_name":"context_st1"
+    },
+    {
+      "column_name":"context_index"
+    },
+    {
+      "column_name":"s_nid_pv7_c2c"
+    },
+    {
+      "column_name":"s_nid_ipv7_c2c"
+    },
+    {
+      "column_name":"s_nid_payuv7_c2c"
+    },
+    {
+      "column_name":"s_nid_gmv7_c2c"
+    },
+    {
+      "column_name":"s_nid_pv14_c2c"
+    },
+    {
+      "column_name":"s_nid_ipv14_c2c"
+    },
+    {
+      "column_name":"s_nid_payuv14_c2c"
+    },
+    {
+      "column_name":"s_nid_gmv14_c2c"
+    },
+    {
+      "column_name":"pricerank"
+    },
+    {
+      "column_name":"s_nid_pv30_c2c"
+    },
+    {
+      "column_name":"s_nid_ipv30_c2c"
+    },
+    {
+      "column_name":"s_nid_payuv30_c2c"
+    },
+    {
+      "column_name":"s_nid_gmv30_c2c"
+    }
+  ],
+  "client_seq_length":[
+    {
+      "column_name":"client_seq_length"
+    }
+  ],
+  "client_seq":[
+    {
+      "column_name":"item_id_d"
+    },
+    {
+      "column_name":"item_cate_id_d"
+    },
+    {
+      "column_name":"item_brand_id_d"
+    },
+    {
+      "column_name":"item_seller_id_d"
+    },
+    {
+      "column_name":"itemtag"
+    },
+    {
+      "column_name":"title"
+    },
+    {
+      "column_name":"pricerank"
+    },
+    {
+      "column_name":"context_cnt"
+    },
+    {
+      "column_name":"context_src"
+    },
+    {
+      "column_name":"context_time1"
+    },
+    {
+      "column_name":"context_st1"
+    }
+  ],
+  "pvexpose_seq_length":[
+    {
+      "column_name":"pvexpose_seq_length"
+    }
+  ],
+  "pvexpose_seq":[
+    {
+      "column_name":"item_id_d"
+    },
+    {
+      "column_name":"item_cate_id_d"
+    },
+    {
+      "column_name":"item_brand_id_d"
+    },
+    {
+      "column_name":"item_seller_id_d"
+    },
+    {
+      "column_name":"itemtag"
+    },
+    {
+      "column_name":"title"
+    },
+    {
+      "column_name":"pricerank"
+    }
+  ],
+  "search_click_seq_length":[
+    {
+      "column_name":"search_click_seq_length"
+    }
+  ],
+  "search_click_seq":[
+    {
+      "column_name":"item_id"
+    },
+    {
+      "column_name":"cate_id"
+    },
+    {
+      "column_name":"brand_id"
+    },
+    {
+      "column_name":"seller_id"
+    },
+    {
+      "column_name":"pricerank"
+    },
+    {
+      "column_name":"title"
+    },
+    {
+      "column_name":"time"
+    }
+  ],
+  "offline_page_seq_length":[
+    {
+      "column_name":"offline_page_seq_length"
+    }
+  ],
+  "offline_page_seq":[
+    {
+      "column_name":"item_id"
+    },
+    {
+      "column_name":"cate_id"
+    },
+    {
+      "column_name":"brand_id"
+    },
+    {
+      "column_name":"seller_id"
+    },
+    {
+      "column_name":"itemtag"
+    },
+    {
+      "column_name":"pricerank"
+    },
+    {
+      "column_name":"py_price_list"
+    },
+    {
+      "column_name":"pv_pos"
+    },
+    {
+      "column_name":"is_p4p"
+    },
+    {
+      "column_name":"page"
+    },
+    {
+      "column_name":"delta_time"
+    },
+    {
+      "column_name":"click"
+    },
+    {
+      "column_name":"click_stay_time"
+    },
+    {
+      "column_name":"add_cart_from_db"
+    },
+    {
+      "column_name":"add_favorite"
+    },
+    {
+      "column_name":"queryseg_norm"
+    },
+    {
+      "column_name":"queryseg_norm_encode"
+    },
+    {
+      "column_name":"mlrscore"
+    },
+    {
+      "column_name":"pv_click_num"
+    },
+    {
+      "column_name":"seller_repeat_times"
+    },
+    {
+      "column_name":"brand_repeat_times"
+    }
+  ],
+  "pv_scene_seq_length":[
+    {
+      "column_name":"pv_scene_seq_length"
+    }
+  ],
+  "pv_scene_seq":[
+    {
+      "column_name":"scene"
+    },
+    {
+      "column_name":"fromScene"
+    },
+    {
+      "column_name":"expItemId"
+    },
+    {
+      "column_name":"tapActs"
+    },
+    {
+      "column_name":"stayDur"
+    },
+    {
+      "column_name":"appStayDur"
+    },
+    {
+      "column_name":"delta_time"
+    },
+    {
+      "column_name":"time_index"
+    }
+  ],
+  "pv_item_seq_length":[
+    {
+      "column_name":"pv_item_seq_length"
+    }
+  ],
+  "pv_item_seq":[
+    {
+      "column_name":"expose_item"
+    },
+    {
+      "column_name":"item_cate_id_d"
+    },
+    {
+      "column_name":"item_seller_id_d"
+    },
+    {
+      "column_name":"item_brand_id_d"
+    },
+    {
+      "column_name":"expIdPos"
+    },
+    {
+      "column_name":"scene"
+    },
+    {
+      "column_name":"fromScene"
+    },
+    {
+      "column_name":"time_index"
+    },
+    {
+      "column_name":"queryId"
+    }
+  ],
+  "longpay_seq_length":[
+    {
+      "column_name":"longpay_seq_length"
+    }
+  ],
+  "longpay_seq":[
+    {
+      "column_name":"item_id_d"
+    },
+    {
+      "column_name":"item_cate_id_d"
+    },
+    {
+      "column_name":"item_brand_id_d"
+    },
+    {
+      "column_name":"item_seller_id_d"
+    },
+    {
+      "column_name":"itemtag"
+    },
+    {
+      "column_name":"pricerank"
+    },
+    {
+      "column_name":"lp_cnt"
+    },
+    {
+      "column_name":"lp_time"
+    }
+  ],
+  "longtermclick_seq_length":[
+    {
+      "column_name":"longtermclick_seq_length"
+    }
+  ],
+  "longtermclick_seq":[
+    {
+      "column_name":"item_id_d"
+    },
+    {
+      "column_name":"item_cate_id_d"
+    },
+    {
+      "column_name":"item_brand_id_d"
+    },
+    {
+      "column_name":"item_seller_id_d"
+    },
+    {
+      "column_name":"itemtag"
+    },
+    {
+      "column_name":"pricerank"
+    },
+    {
+      "column_name":"ltc_cnt"
+    },
+    {
+      "column_name":"ltc_time"
+    },
+    {
+      "column_name":"ltc_st"
+    }
+  ]
+}
