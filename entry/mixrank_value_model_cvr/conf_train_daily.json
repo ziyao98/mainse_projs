@@ -1,0 +1,88 @@
+{
+  "customized_functions": {
+    "min_max_scalar": {
+      "open": false,
+      "interval": 1
+    },
+    "save_ckpt_before_exit": {
+      "open": true,
+      "global_auc_threshold": 0.8,
+      "current_auc_threshold": 0.8,
+      "enable_check_weights": true,
+      "max_continuous_aliivr_alarm_num":2
+    },
+    "sync_ckpt": {
+      "open": true,
+      "global_auc_threshold": 0.8,
+      "current_auc_threshold": 0.8,
+      "enable_check_weights": true,
+      "max_continuous_aliivr_alarm_num":2
+    },
+    "timeline_hook": {
+      "open": false,
+      "worker_id_seed": 50,
+      "save_secs": 1800,
+      "show_memory": false
+    },
+    "train_summary": {
+      "open": true,
+      "save_steps": 3000
+    }
+  },
+  "run_mode": "Train",
+  "num_reader": 1,
+  "num_epochs": 1,
+  "read_mode": "odps_column_store",
+  "training_queue_capacity": 4,
+  "min_after_dequeue": 0,
+  "mode": "distribute",
+  "automatic_stage": true,
+  "automatic_stage_num_threads": 12,
+  "automatic_stage_capacity": 12,
+  "save_checkpoint_secs": 3600,
+  "max_to_keep_ckpt_count": 5,
+  "conf_prefix": "/entry/mixrank_value_model_cvr/",
+  "cotrain_conf" : {
+    "reset_features_user" : "opt_seq_context_time1|client_seq_context_time1|user_seller_avg_st_90|user_seller_avg_st_180|user_seller_collect_90|user_seller_collect_180|cate_item_pv_30|cate_item_ipv_30|cate_item_pay_30|cate_item_cart_30|cate_item_fav_30|cate_item_st_30|cate_item_avg_st_30",
+    "use_lr_cs" : "false",
+    "npu_cal_data": "false",
+    "use_staged" : "false",
+    "orc_reader" : "true",
+    "model_type" : "base_mixrank_value_model_cvr",
+    "cotrain_conf" : "conf_task.json",
+    "optimizer" : "AdagradDecayV2",
+    "decay_step" : "14971244880",
+    "decay_rate" : "0.99999999",
+    "embedding_variable" : "true",
+    "atten_mode" : "ln",
+    "dnn_hidden_units" : "512|256|64",
+    "bias_dnn_hidden_units" : "256|64",
+    "steps_to_live" : "7000000",
+    "file_shuffle" : "true",
+    "restore_versions" : "true",
+    "gauc":"pp_level|pay_cnt"
+  },
+  "fg_mode": "search",
+  "model_class": "main_cotrain_streaming.Train",
+  "is_local": "false",
+  "batch_size": 1024,
+  "check_data": true,
+  "main_col_name": "id",
+  "source": {
+    "CVR": [
+      {
+        "sample_name": "mainse_mix_rank_cvr_expr_backbone_ut_di",
+        "odps_project": "search_offline",
+        "odps_table": "mainse_mix_rank_cvr_expr_backbone_ut_di",
+        "train_parts": "${bizdate}",
+        "eval_parts": "${bizdate}",
+        "odps_partitions": "${bizdate}",
+        "seq_extracted": false,
+        "need_transpose": false,
+        "is_debug": false,
+        "odps_table_threads": 8,
+        "slice_per_worker": 50
+      }
+    ]
+  }
+}

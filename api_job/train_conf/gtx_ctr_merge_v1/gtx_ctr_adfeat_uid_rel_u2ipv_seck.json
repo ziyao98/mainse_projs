@@ -1,0 +1,61 @@
+{
+  "customized_functions": {
+    "save_ckpt_before_exit": {
+      "open": true
+    },
+    "sync_ckpt": {
+      "open": true
+    },
+    "timeline_hook": {
+      "open": false,
+      "worker_id_seed": 50,
+      "save_secs": 1800,
+      "show_memory": false
+    },
+    "train_summary": {
+      "open": true,
+      "save_steps": 3000
+    },
+    "send_incr_vars": {
+      "reuse_topic": false,
+      "open": true,
+      "first_trigger_time": 9999999,
+      "interval_time": 99999,
+      "rtp_table_name": "gtx_ctr_merge_v1",
+      "rtp_table_topic": "gtx_ctr_merge_v1_${eval_parts}",
+      "global_auc_threshold": "0.999999",
+      "current_auc_threshold": "0.999999"
+    }
+  },
+  "run_mode": "Train",
+  "num_reader": 1,
+  "num_epochs": 1,
+  "read_mode": "odps_column_store",
+  "training_queue_capacity": 4,
+  "min_after_dequeue": 0,
+  "mode": "distribute",
+  "automatic_stage": true,
+  "automatic_stage_num_threads": 8,
+  "automatic_stage_capacity": 8,
+  "save_checkpoint_secs": 2400,
+  "max_to_keep_ckpt_count": 5,
+  "cotrain_conf": "cotrain_conf=gtx_merge_v1/ctr_odl_2020_adfeat_uid_rel_u2ipv_seck.json,use_lr_cs=true,gs_init=2007879253,warmstart=false,reset_clock=true,use_staged=false,orc_reader=true,model_type=base_two_tower_seq_atten_v2,optimizer=AdagradDecayV2,decay_step=14971244880,decay_rate=0.99999999,embedding_variable=true,atten_mode=ln,dnn_hidden_units=1648|1336|976|664|88,bias_dnn_hidden_units=528|336|176|40,steps_to_live=25000000,file_shuffle=true,reset_week=true,reset_pos=true,reset_rec=true,restore_versions=true",
+  "fg_mode": "search",
+  "model_class": "main_cotrain_streaming.Train",
+  "is_local": "false",
+  "batch_size": 1024,
+  "source": {
+    "CTR": {
+      "sample_name": "lsc_log_ctr_neg_one_fifth_orc_hash_nantong_expr",
+      "odps_project": "search_offline",
+      "odps_table": "lsc_log_ctr_neg_one_fifth_orc_hash_nantong_expr",
+      "train_parts": "${train_parts}",
+      "eval_parts": "${train_parts}",
+      "odps_partitions": "${train_parts}",
+      "seq_extracted": false,
+      "need_transpose": false,
+      "is_debug": false,
+      "odps_table_threads": 8
+    }
+  }
+}

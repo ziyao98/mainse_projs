@@ -1,0 +1,13 @@
+{
+  "comment": "main search model",
+  "sources": [
+    {
+      "model_name": "CVR",
+      "fg_conf": "conf_fg.json",
+      "mc_conf": "conf_mc.json",
+      "prob": "1",
+      "auc_reset_step": "50000",
+      "initial_learning_rate": 0.01
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "customized_functions": {
+    "save_ckpt_before_exit": {
+      "open": true
+    },
+    "sync_ckpt": {
+      "open": true
+    },
+    "timeline_hook": {
+      "open": false,
+      "worker_id_seed": 50,
+      "save_secs": 1800,
+      "show_memory": false
+    },
+    "train_summary": {
+      "open": true,
+      "save_steps": 3000
+    },
+    "sync_send_swift": {
+      "reuse_topic": false,
+      "open": false,
+      "first_trigger_time": 9999999,
+      "interval_time": 99999,
+      "swift_partition_count": 1,
+      "swift_partition_max_buffer_size": 256000,
+      "rtp_table_name": "gtx_ctr_merge_v2",
+      "rtp_table_topic": "gtx_ctr_merge_v2_${eval_parts}",
+      "output_collection": "mlp_output_collection",
+      "global_auc_threshold": "0.999999",
+      "current_auc_threshold": "0.999999"
+    }
+  },
+  "run_mode": "Predict",
+  "num_reader": 1,
+  "num_epochs": 1,
+  "read_mode": "odps_column_store",
+  "training_queue_capacity": 4,
+  "min_after_dequeue": 0,
+  "mode": "distribute",
+  "automatic_stage": true,
+  "automatic_stage_num_threads": 8,
+  "automatic_stage_capacity": 8,
+  "save_checkpoint_secs": 2400,
+  "max_to_keep_ckpt_count": 5,
+  "conf_prefix": "/entry/qc_stacking_diff2/",
+  "cotrain_conf" : {
+    "do_diff" : "true",
+    "reset_step_one" : "true",
+    "max_predict_steps" : "1000",
+    "predict_postfix" : "qc_stacking_vb_diff_20230718",
+    "predict" : "true",
+    "cotrain_focus_one" : "CTR",
+    "warmstart" : "false",
+    "cotrain_conf" : "conf_task.json",
+    "model_type" : "base_stacking_vb_seq",
+    "steps_to_live" : "25000000",
+    "decay_step" : "14971244880",
+    "restore_versions" : "true",
+    "gs_init" : "0"
+  },
+  "fg_mode": "search",
+  "model_class": "main_cotrain_streaming.Train",
+  "is_local": "false",
+  "batch_size": 1024,
+  "source": {
+    "CTR": [
+        {
+        "sample_name": "mainse_rank_xfc_ctr_sample_hc",
+        "odps_project": "search_algo",
+        "odps_table": "mainse_rank_xfc_ctr_sample_hc",
+        "train_parts": "20230718",
+        "eval_parts": "20230718",
+        "seq_extracted": false,
+        "need_transpose": false,
+        "is_debug": false,
+        "odps_table_threads": 8
+      },
+      {
+        "sample_name": "page_seq_tiled_hash_cluster_add_diff_ctr",
+        "odps_project": "search_offline",
+        "odps_table": "page_seq_tiled_hash_cluster_add_diff_ctr",
+        "train_parts": "20230718",
+        "eval_parts": "20230718",
+        "seq_extracted": false,
+        "need_transpose": false,
+        "is_debug": false,
+        "odps_table_threads": 8
+      }
+      ]
+  }
+}

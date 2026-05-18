@@ -1,0 +1,110 @@
+{
+  "ps": {
+    "count": 100,
+    "resourcePlan": {
+      "priority": {
+        "major_priority": 32,
+        "minor_priority": 0
+      },
+      "resources": [
+        {
+          "slotResources": [
+            {
+              "name": "T4",
+              "amount": 0
+            },
+            {
+              "name": "cpu",
+              "amount": 600
+            },
+            {
+              "name": "mem",
+              "amount": 18000
+            },
+            {
+              "name": "HIGH_CPU",
+              "amount": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "worker": {
+    "count": 600,
+    "resourcePlan": {
+      "priority": {
+        "major_priority": 64,
+        "minor_priority": 0
+      },
+      "resources": [
+        {
+          "slotResources": [
+            {
+              "name": "T4",
+              "amount": 0
+            },
+            {
+              "name": "cpu",
+              "amount": 800
+            },
+            {
+              "name": "mem",
+              "amount": 18000
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "chief": {
+    "count": 1,
+    "resourcePlan": {
+      "priority": {
+        "major_priority": 32,
+        "minor_priority": 0
+      },
+      "resources": [
+        {
+          "slotResources": [
+            {
+              "name": "T4",
+              "amount": 0
+            },
+            {
+              "name": "cpu",
+              "amount": 800
+            },
+            {
+              "name": "mem",
+              "amount": 20000
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "tensorboard": {
+    "count": 1,
+    "resourcePlan": {
+      "resources": [
+        {
+          "slotResources": [
+            {
+              "name": "T4",
+              "amount": 0
+            },
+            {
+              "name": "cpu",
+              "amount": 200
+            },
+            {
+              "name": "mem",
+              "amount": 20000
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

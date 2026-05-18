@@ -1,0 +1,20 @@
+{
+  "debugOptions":
+  {
+    "debugTensorWatchOpts":
+      [
+        {
+          "nodeName": "CTR_Bias_Score_Network/concat"
+        },
+        {
+          "nodeName": "CTR_Main_Score_Network/concat"
+        },
+        {
+          "nodeName": "Embedding_Layer/FeatureGenerator_2/Embedding_Layer/rec_type_shared_embedding/fg_train_rec_type_shared_embedding"
+        },
+        {
+          "nodeName": "Embedding_Layer/FeatureGenerator_2/Embedding_Layer/item_id_d_shared_embedding/fg_train_item_id_d_shared_embedding"
+        }
+      ]
+  }
+}

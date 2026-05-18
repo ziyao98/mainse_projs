@@ -1,0 +1,13 @@
+{
+  "comment": "main search mix rank value ctr model",
+  "sources": [
+    {
+      "model_name": "CTR",
+      "fg_conf": "conf_fg.json",
+      "mc_conf": "conf_mc_ltr.json",
+      "prob": "1",
+      "auc_reset_step": "50000",
+      "initial_learning_rate": 0.01
+    }
+  ]
+}

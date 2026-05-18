@@ -1,0 +1,62 @@
+{
+  "customized_functions": {
+    "save_ckpt_before_exit": {
+      "open": false
+    },
+    "sync_ckpt": {
+      "open": true
+    },
+    "timeline_hook": {
+      "open": false,
+      "worker_id_seed": 50,
+      "save_secs": 1800,
+      "show_memory": false
+    },
+    "train_summary": {
+      "open": true,
+      "save_steps": 3000
+    },
+    "send_incr_vars": {
+      "reuse_topic": true,
+      "open": true,
+      "first_trigger_time": 1200,
+      "dense_send_interval_time": 600,
+      "sparse_send_interval_time": 1200,
+      "rtp_table_name": "gtx_cvr_rankloss_adfeat_cartseq_odl_tf112",
+      "rtp_table_topic": "gtx_cvr_rankloss_adfeat_cartseq_odl_tf112_${eval_parts}",
+      "global_auc_threshold": "0.85",
+      "current_auc_threshold": "0.85"
+    }
+  },
+  "run_mode": "Train",
+  "num_reader": 1,
+  "num_epochs": 1,
+  "read_mode": "swift",
+  "training_queue_capacity": 4,
+  "min_after_dequeue": 0,
+  "mode": "distribute",
+  "automatic_stage": true,
+  "automatic_stage_num_threads": 24,
+  "automatic_stage_capacity": 24,
+  "save_checkpoint_secs": 2400,
+  "max_to_keep_ckpt_count": 5,
+  "cotrain_conf": "ce_loss=true,fix_partital_embedding=true,fix_embeddings=item_id_d|queryseg_norm_d|pid_c2c|title|queryseg_norm|week|clock|rec_type,npu_cal_data=false,sending_all_variables=true,emb_trainable=true,bucketize_emb_trainable=true,reset_clock=true,use_staged=false,orc_reader=false,cotrain_conf=gtx_merge_v1/cvr_odl_2020_cartseq_base_streaming.json,model_type=base_two_tower_seq_atten_rank_loss,optimizer=AdagradDecayV2,decay_step=14971244880,decay_rate=0.99999999,embedding_variable=true,atten_mode=ln,dnn_hidden_units=1648|1336|976|664|88,bias_dnn_hidden_units=528|336|176|40,steps_to_live=150000000000,file_shuffle=true,reset_week=true,reset_pos=true,reset_rec=true,restore_versions=true",
+  "fg_mode": "search",
+  "model_class": "main_cotrain_streaming.Train",
+  "is_local": "false",
+  "batch_size": 1024,
+  "source": {
+    "CVR": {
+      "sample_name": "aop_mainse_cvr_stream_sample_page_seq",
+      "end_point": "http://fs-proxy.vip.tbsite.net:3066/swift_na61_pora",
+      "swift_topic": "aop_mainse_cvr_stream_sample_page_seq",
+      "start_time": "now",
+      "message_type": "binary",
+      "pos_ratio_min": 0.01,
+      "pos_ratio_max": 0.05,
+      "validator_buffer_size": 30000,
+      "wait_until_start_time": false,
+      "validator_chief_enable": false
+    }
+  }
+}

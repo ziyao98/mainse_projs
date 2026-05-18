@@ -1,0 +1,110 @@
+{
+  "ps": {
+    "count": 80,
+    "resourcePlan": {
+      "priority": {
+        "major_priority": 32,
+        "minor_priority": 0
+      },
+      "resources": [
+        {
+          "slotResources": [
+            {
+              "name": "T4",
+              "amount": 0
+            },
+            {
+              "name": "cpu",
+              "amount": 1500
+            },
+            {
+              "name": "mem",
+              "amount": 60000
+            },
+            {
+              "name": "HIGH_CPU",
+              "amount": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "worker": {
+    "count": 127,
+    "resourcePlan": {
+      "priority": {
+        "major_priority": 64,
+        "minor_priority": 0
+      },
+      "resources": [
+        {
+          "slotResources": [
+            {
+              "name": "T4",
+              "amount": 0
+            },
+            {
+              "name": "cpu",
+              "amount": 5000
+            },
+            {
+              "name": "mem",
+              "amount": 50000
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "chief": {
+    "count": 1,
+    "resourcePlan": {
+      "priority": {
+        "major_priority": 32,
+        "minor_priority": 0
+      },
+      "resources": [
+        {
+          "slotResources": [
+            {
+              "name": "T4",
+              "amount": 0
+            },
+            {
+              "name": "cpu",
+              "amount": 2000
+            },
+            {
+              "name": "mem",
+              "amount": 50000
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "tensorboard": {
+    "count": 1,
+    "resourcePlan": {
+      "resources": [
+        {
+          "slotResources": [
+            {
+              "name": "T4",
+              "amount": 0
+            },
+            {
+              "name": "cpu",
+              "amount": 200
+            },
+            {
+              "name": "mem",
+              "amount": 35000
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

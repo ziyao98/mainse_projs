@@ -1,0 +1,124 @@
+{
+  "item_columns":[
+    {"column_name": "s_seller_payuv30_c2c"},
+    {"column_name": "item_cate_id_d"},
+    {"column_name": "comment_count"},
+    {"column_name": "s_seller_ipv30_c2c"},
+    {"column_name": "s_seller_pv30_c2c"},
+    {"column_name": "all_seller_ipv30_c2c"},
+    {"column_name": "uvsum"},
+    {"column_name": "all_seller_payuv30_c2c"},
+    {"column_name": "s_nid_payuv30_c2c"},
+    {"column_name": "itemtag"},
+    {"column_name": "item_age_d"},
+    {"column_name": "pricerank"},
+    {"column_name": "all_nid_payuv30_c2c"},
+    {"column_name": "all_nid_ipv30_c2c"},
+    {"column_name": "launch_time_c2c"},
+    {"column_name": "s_nid_pv30_c2c"},
+    {"column_name": "item_brand_id_d"},
+    {"column_name": "item_price_d"},
+    {"column_name": "s_nid_gmv30_c2c"}
+  ],
+
+  "query_columns":[
+    {"column_name": "query_norm"},
+    {"column_name": "query_brand"},
+    {"column_name": "rel_cate"},
+    {"column_name": "rel_top1_cate"},
+    {"column_name": "rel_leaf_cate"},
+    {"column_name": "rel_top1_leaf_cate"},
+    {"column_name": "is_contains_zh"}
+  ],
+
+  "ranking_score_columns":[
+    {"column_name": "uw"},
+    {"column_name": "vp"},
+    {"column_name": "xf"},
+    {"column_name": "ctr"},
+    {"column_name": "bid"},
+    {"column_name": "cvr"},
+    {"column_name": "uc"},
+    {"column_name": "xg"}
+  ],
+
+  "ui_columns":[
+    {"column_name": "bkt_id"},
+    {"column_name": "is_first_page"},
+    {"column_name": "page_seq"},
+    {"column_name": "is_dynamic_ad"},
+    {"column_name": "is_qzt"},
+    {"column_name": "qzt_ecpm"},
+    {"column_name": "qzt_bid_price"},
+    {"column_name": "is_p4p"},
+    {"column_name": "up_price"}
+  ],
+
+  "user_columns":[
+    {"column_name": "pay_ord_days_1m"},
+    {"column_name": "pay_ord_days_3m"},
+    {"column_name": "pay_ord_days_6m"},
+    {"column_name": "tm_level"},
+    {"column_name": "final_rank_score"},
+    {"column_name": "vip_level_name"},
+    {"column_name": "pay_fee_rank_score"},
+    {"column_name": "buyer_star_name"},
+    {"column_name": "click_item_price"},
+    {"column_name": "city_level"},
+    {"column_name": "all_day30_pay_cnt"},
+    {"column_name": "city_name"},
+    {"column_name": "pay_leafcat_cnt"},
+    {"column_name": "s_day30_pv"},
+    {"column_name": "all_day30_ipv"},
+    {"column_name": "id_gender"},
+    {"column_name": "pay_cnt"},
+    {"column_name": "click_cnt"},
+    {"column_name": "pay_ord_days_1y"},
+    {"column_name": "pay_ord_cnt_3m"},
+    {"column_name": "user_power"},
+    {"column_name": "pay_fee"},
+    {"column_name": "pp_level"},
+    {"column_name": "pay_ord_cnt_1m"},
+    {"column_name": "pay_ord_amt_1m"},
+    {"column_name": "prov_name"},
+    {"column_name": "id_age"},
+    {"column_name": "s_day30_pay_fee"},
+    {"column_name": "ipv_1m"},
+    {"column_name": "pay_ord_cnt_1y"}
+  ],
+
+  "mainse_seq_length": [
+    {
+      "column_name": "mainse_seq_length"
+    }
+  ],
+
+  "mainse_seq": [
+    {"column_name": "vb"},
+    {"column_name": "vu"},
+    {"column_name": "xf"},
+    {"column_name": "xg"},
+    {"column_name": "vp"},
+    {"column_name": "cate_id"},
+    {"column_name": "seller_id"},
+    {"column_name": "brand_id"},
+    {"column_name": "type"}
+  ],
+
+  "ad_seq_length": [
+    {
+      "column_name": "ad_seq_length"
+    }
+  ],
+
+  "ad_seq": [
+    {"column_name": "ctr"},
+    {"column_name": "cvr"},
+    {"column_name": "up_price"},
+    {"column_name": "cate_id"},
+    {"column_name": "seller_id"},
+    {"column_name": "brand_id"},
+    {"column_name": "type"}
+  ]
+}
+

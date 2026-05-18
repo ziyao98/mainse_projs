@@ -1,0 +1,82 @@
+{
+  "customized_functions": {
+    "min_max_scalar": {
+      "open": false,
+      "interval": 1
+    },
+    "save_ckpt_before_exit": {
+      "open": false
+    },
+    "sync_ckpt": {
+      "open": false
+    },
+    "timeline_hook": {
+      "open": false,
+      "worker_id_seed": 50,
+      "save_secs": 1800,
+      "show_memory": false
+    },
+    "train_summary": {
+      "open": true,
+      "save_steps": 3000
+    }
+  },
+  "run_mode": "Predict",
+  "num_reader": 1,
+  "num_epochs": 1,
+  "read_mode": "odps_column_store",
+  "training_queue_capacity": 4,
+  "min_after_dequeue": 0,
+  "mode": "distribute",
+  "automatic_stage": true,
+  "automatic_stage_num_threads": 12,
+  "automatic_stage_capacity": 12,
+  "save_checkpoint_secs": 10800,
+  "max_to_keep_ckpt_count": 5,
+  "conf_prefix": "/entry/mixrank_value_model_seq_cvr/",
+  "cotrain_conf" : {
+    "reset_features_user" : "uw",
+    "predict_postfix" : "mixrank_model_cvr_mseq_novb_0105",
+    "predict" : "true",
+    "cotrain_focus_one" : "CVR",
+    "use_lr_cs" : "false",
+    "npu_cal_data": "false",
+    "use_staged" : "false",
+    "orc_reader" : "true",
+    "model_type" : "base_mixrank_value_model_seq_cvr_fix",
+    "cotrain_conf" : "conf_task_mseq_novb.json",
+    "optimizer" : "AdagradDecayV2",
+    "decay_step" : "14971244880",
+    "decay_rate" : "0.99999999",
+    "embedding_variable" : "true",
+    "atten_mode" : "ln",
+    "dnn_hidden_units" : "512|512|256|256|128|64",
+    "bias_dnn_hidden_units" : "256|64",
+    "steps_to_live" : "7000000",
+    "file_shuffle" : "true",
+    "restore_versions" : "true",
+    "gauc":"pp_level|pay_cnt",
+    "atten_columns": "item_columns|ui_columns"
+  },
+  "fg_mode": "search",
+  "model_class": "main_cotrain_streaming.Train",
+  "is_local": "false",
+  "batch_size": 2048,
+  "source": {
+    "CVR": [
+      {
+        "sample_name": "mainse_mixrank_xfc_cvr_sample",
+        "odps_project": "search_offline",
+        "odps_table": "mainse_mixrank_xfc_cvr_sample",
+        "train_parts": "20250105",
+        "eval_parts": "20250105",
+        "odps_partitions": "20250105",
+        "seq_extracted": false,
+        "need_transpose": false,
+        "is_debug": false,
+        "odps_table_threads": 8,
+        "slice_per_worker": 50
+      }
+    ]
+  }
+}

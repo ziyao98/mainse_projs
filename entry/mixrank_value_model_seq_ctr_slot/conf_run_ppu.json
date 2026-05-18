@@ -1,0 +1,141 @@
+{
+    "ps": {
+      "count": 80,
+      "resourcePlan": {
+        "priority": {
+          "major_priority": 32,
+          "minor_priority": 0
+        },
+        "resources": [
+          {
+            "slotResources": [
+              {
+                "name": "T4",
+                "amount": 0
+              },
+              {
+                "name": "cpu",
+                "amount": 2000
+              },
+              {
+                "name": "mem",
+                "amount": 40000
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "worker": {
+      "count": 64,
+      "resourcePlan": {
+        "priority": {
+          "major_priority": 64,
+          "minor_priority": 0
+        },
+        "resources": [
+          {
+            "slotResources": [
+              {
+                "name": "T4",
+                "amount": 0
+              },
+              {
+                "name": "cpu",
+                "amount": 2000
+              },
+              {
+                "name": "gpu",
+                "amount": 50
+              },
+              {
+                "name": "mem",
+                "amount": 40000
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reader": {
+      "count": 128,
+      "resourcePlan": {
+        "priority": {
+          "major_priority": 32,
+          "minor_priority": 0
+        },
+        "resources": [
+          {
+            "slotResources": [
+              {
+                "name": "T4",
+                "amount": 0
+              },
+              {
+                "name": "cpu",
+                "amount": 1000
+              },
+              {
+                "name": "mem",
+                "amount": 60000
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "chief": {
+      "count": 1,
+      "resourcePlan": {
+        "priority": {
+          "major_priority": 32,
+          "minor_priority": 0
+        },
+        "resources": [
+          {
+            "slotResources": [
+              {
+                "name": "T4",
+                "amount": 0
+              },
+              {
+                "name": "cpu",
+                "amount": 2000
+              },
+              {
+                "name": "mem",
+                "amount": 60000
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "tensorboard": {
+      "count": 1,
+      "resourcePlan": {
+        "priority": {
+          "major_priority": 32,
+          "minor_priority": 0
+        },
+        "resources": [
+          {
+            "slotResources": [
+              {
+                "name": "T4",
+                "amount": 0
+              },
+              {
+                "name": "cpu",
+                "amount": 3000
+              },
+              {
+                "name": "mem",
+                "amount": 40000
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }

@@ -1,0 +1,13 @@
+{
+  "comment": "main search model",
+  "sources": [
+    {
+      "model_name": "CVR",
+      "fg_conf": "fg_conf_gtx_cvr_merge_v1.json",
+      "mc_conf": "gtx_merge_v1/mc_conf_cvr_useritemplus_lpc_cartseq_base.json",
+      "prob": "1",
+      "auc_reset_step": "100000",
+      "initial_learning_rate": 0.01
+    }
+  ]
+}

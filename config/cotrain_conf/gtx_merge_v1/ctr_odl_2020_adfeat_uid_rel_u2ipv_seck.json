@@ -1,0 +1,13 @@
+{
+  "comment": "main search model",
+  "sources": [
+    {
+      "model_name": "CTR",
+      "fg_conf": "fg_conf_gtx_ctr_merge_v1.json",
+      "mc_conf": "gtx_merge_v1/mc_conf_ctr_useritemplus_adfeat_uid_rel_u2ipv_seck.json",
+      "prob": "1",
+      "auc_reset_step": "100000",
+      "initial_learning_rate": 0.01
+    }
+  ]
+}

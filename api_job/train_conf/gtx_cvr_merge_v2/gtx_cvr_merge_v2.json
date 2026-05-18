@@ -1,0 +1,64 @@
+{
+  "customized_functions": {
+    "save_ckpt_before_exit": {
+      "open": true
+    },
+    "sync_ckpt": {
+      "open": true
+    },
+    "timeline_hook": {
+      "open": false,
+      "worker_id_seed": 50,
+      "save_secs": 1800,
+      "show_memory": false
+    },
+    "train_summary": {
+      "open": true,
+      "save_steps": 3000
+    },
+    "sync_send_swift": {
+      "reuse_topic": false,
+      "open": true,
+      "first_trigger_time": 9999999,
+      "interval_time": 99999,
+      "swift_partition_count": 1,
+      "swift_partition_max_buffer_size": 256000,
+      "rtp_table_name": "gtx_cvr_merge_v2",
+      "rtp_table_topic": "gtx_cvr_merge_v2",
+      "output_collection": "mlp_output_collection",
+      "global_auc_threshold": "0.999999",
+      "current_auc_threshold": "0.999999"
+    }
+  },
+  "run_mode": "Train",
+  "num_reader": 1,
+  "num_epochs": 1,
+  "read_mode": "odps_column_store",
+  "training_queue_capacity": 4,
+  "min_after_dequeue": 0,
+  "mode": "distribute",
+  "automatic_stage": true,
+  "automatic_stage_num_threads": 8,
+  "automatic_stage_capacity": 8,
+  "save_checkpoint_secs": 2400,
+  "max_to_keep_ckpt_count": 5,
+  "cotrain_conf": "embedding_checkpoint_dir=dfs://ea120dfssearch1--cn-shanghai/pora/training_released/ckpt/gtx_cvr_rankloss_adfeat_lpcadfeat_cartseq/202106240147/data,warmstart=true,cotrain_conf=gtx_merge_v2/cvr_odl_2021_merge_v2.json,model_type=base_two_tower_seq_atten_rank_loss,decay_step=14971244880,steps_to_live=13000000,file_shuffle=true,restore_versions=true,use_lr_cs=true,gs_init=0",
+  "fg_mode": "search",
+  "model_class": "main_cotrain_streaming.Train",
+  "is_local": "false",
+  "batch_size": 1024,
+  "source": {
+    "CVR": {
+      "sample_name": "lsc_log_cvr_neg_one_fifth_orc_hash_nantong_expr",
+      "odps_project": "search_offline",
+      "odps_table": "lsc_log_cvr_neg_one_fifth_orc_hash_nantong_expr",
+      "train_parts": "20210610,20210611,20210612,20210613,20210614,20210615,20210616,20210617,20210618,20210619,20210620",
+      "eval_parts": "20210625",
+      "odps_partitions": "20210610,20210611,20210612,20210613,20210614,20210615,20210616,20210617,20210618,20210619,20210620,20210625",
+      "seq_extracted": false,
+      "need_transpose": false,
+      "is_debug": false,
+      "odps_table_threads": 8
+    }
+  }
+}

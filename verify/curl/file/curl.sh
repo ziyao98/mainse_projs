@@ -1,0 +1,1 @@
+curl -X POST http://11.139.188.92:32345/SearchService/search -d @curl_q
