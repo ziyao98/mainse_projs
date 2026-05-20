@@ -27,7 +27,7 @@
     }
   },
   "worker":{
-    "count":256,
+    "count":128,
     "resourcePlan":{
       "priority":{
         "major_priority":32,
